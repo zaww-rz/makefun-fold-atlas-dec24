@@ -1,0 +1,1 @@
+{"description":"FOLD ATLAS — fold distant districts beside you: 12 districts, 288 landmarks, 4,608 delivery routes","engines":{"node":">=22.18"},"license":"MIT","name":"makefun-fold-atlas-dec24","scripts":{"serve":"node serve.ts","test":"node test.mjs"},"type":"module","version":"1.0.0"}
